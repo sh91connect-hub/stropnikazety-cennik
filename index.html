@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>stropni-kazety.com · Možnosti první fáze spolupráce</title>
+  <meta name="description" content="Možnosti první fáze spolupráce pro e-mail marketing e-shopu stropni-kazety.com – zachycení zájmu, prodejní základ a retenční systém."/>
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --bg-soft: #fdf6ec;
+      --paper: #ffffff;
+      --cream: #fff8ec;
+      --ink: #1a1a1f;
+      --muted: #5f6069;
+      --line: rgba(26, 26, 31, .10);
+      --red: #e63946;
+      --orange-deep: #f26419;
+      --orange: #f39200;
+      --yellow: #ffc93c;
+      --grad: linear-gradient(135deg, #e63946 0%, #f26419 38%, #f39200 68%, #ffc93c 100%);
+      --shadow: 0 24px 70px rgba(26, 26, 31, .10);
+      --shadow-soft: 0 16px 44px rgba(26, 26, 31, .07);
+      --radius-xl: 34px;
+      --radius-lg: 24px;
+      --max: 1180px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.58;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: inherit; text-decoration: none; }
+    strong { color: var(--ink); }
+
+    /*
+      ASSETY PRO GITHUB
+      Vytvoř složku /assets vedle index.html a nahraj:
+      assets/almao-logo.webp
+      assets/stefan-hrusovsky.webp
+    */
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(18px);
+      background: rgba(251, 250, 247, .86);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 15px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .brand-logo { width: 118px; height: auto; display: block; }
+    .brand-fallback {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      background: var(--grad);
+      color: #fff;
+      font-weight: 950;
+    }
+    .nav-meta {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .pill {
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255,255,255,.68);
+      font-weight: 750;
+    }
+    .page { overflow: hidden; }
+    section { position: relative; padding: 94px 22px; }
+    .section-soft { background: var(--bg); }
+    .section-paper { background: var(--bg-soft); }
+    .section-dark {
+      background:
+        radial-gradient(circle at 13% 10%, rgba(242, 100, 25, .24), transparent 30%),
+        radial-gradient(circle at 88% 22%, rgba(255, 201, 60, .13), transparent 32%),
+        var(--ink);
+      color: #fff;
+    }
+    .container { max-width: var(--max); margin: 0 auto; position: relative; z-index: 2; }
+    .hero {
+      min-height: 680px;
+      display: grid;
+      align-items: center;
+      background:
+        radial-gradient(circle at 82% 18%, rgba(255, 201, 60, .28), transparent 30%),
+        radial-gradient(circle at 12% 18%, rgba(242, 100, 25, .18), transparent 31%),
+        var(--bg);
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      margin-bottom: 24px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      background: #fff;
+      border: 1px solid var(--line);
+      box-shadow: 0 12px 30px rgba(26, 26, 31, .05);
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 850;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 1040px;
+      margin-bottom: 24px;
+      font-size: clamp(48px, 7vw, 86px);
+      line-height: 1.03;
+      letter-spacing: -.045em;
+      font-weight: 940;
+    }
+    h2 {
+      max-width: 930px;
+      margin-bottom: 20px;
+      font-size: clamp(34px, 4.8vw, 62px);
+      line-height: 1.06;
+      letter-spacing: -.034em;
+      font-weight: 920;
+    }
+    h3 {
+      margin-bottom: 10px;
+      font-size: 24px;
+      line-height: 1.18;
+      letter-spacing: -.02em;
+      font-weight: 900;
+    }
+    .gradient-text {
+      background: var(--grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .lead {
+      max-width: 850px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: clamp(18px, 2vw, 22px);
+      line-height: 1.72;
+    }
+    .section-dark .lead { color: rgba(255,255,255,.76); }
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      font-size: 13px;
+      font-weight: 950;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--orange-deep);
+    }
+    .section-label::before {
+      content: "";
+      width: 38px;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--grad);
+    }
+    .section-dark .section-label { color: var(--yellow); }
+    .meta-strip {
+      margin-top: 38px;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0,1fr));
+      overflow: hidden;
+      border-radius: 24px;
+      background: #fff;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow-soft);
+    }
+    .meta-strip div { padding: 17px 18px; border-right: 1px solid var(--line); }
+    .meta-strip div:last-child { border-right: 0; }
+    .meta-k {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    .meta-v { display: block; font-weight: 900; line-height: 1.24; }
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 24px;
+      margin-top: 44px;
+      align-items: stretch;
+    }
+    .card {
+      border-radius: var(--radius-lg);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 30px;
+      box-shadow: var(--shadow-soft);
+    }
+    .card p { color: var(--muted); margin-bottom: 0; }
+    .note-card {
+      background:
+        radial-gradient(circle at 12% 12%, rgba(255, 201, 60, .22), transparent 33%),
+        var(--cream);
+      border-color: rgba(242, 100, 25, .20);
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: .95fr 1.08fr .95fr;
+      gap: 22px;
+      margin-top: 48px;
+      align-items: stretch;
+    }
+    .price-card {
+      position: relative;
+      border-radius: var(--radius-xl);
+      background: rgba(255,255,255,.055);
+      border: 1px solid rgba(255,255,255,.12);
+      padding: 32px;
+      color: #fff;
+      box-shadow: 0 26px 66px rgba(0,0,0,.16);
+    }
+    .price-card.recommended {
+      transform: scale(1.045);
+      background:
+        linear-gradient(var(--ink), var(--ink)) padding-box,
+        var(--grad) border-box;
+      border: 2px solid transparent;
+      box-shadow: 0 26px 86px rgba(242,100,25,.24);
+      z-index: 2;
+    }
+    .badge {
+      display: inline-flex;
+      margin-bottom: 18px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: var(--grad);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 950;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+    .price-card h3 { color: #fff; font-size: 27px; margin-bottom: 12px; }
+    .phase-sub { color: rgba(255,255,255,.66); font-size: 15px; margin-bottom: 24px; min-height: 48px; }
+    .price { margin: 0 0 8px; font-size: clamp(46px, 5vw, 70px); line-height: 1; letter-spacing: -.04em; font-weight: 950; }
+    .price-note { color: rgba(255,255,255,.60); font-size: 15px; font-weight: 800; margin-bottom: 26px; }
+    .divider { height: 1px; width: 100%; background: rgba(255,255,255,.14); margin: 24px 0; }
+    .features { display: grid; gap: 13px; padding: 0; margin: 0; list-style: none; color: rgba(255,255,255,.78); font-size: 15.5px; }
+    .features li { position: relative; padding-left: 26px; }
+    .features li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--yellow); font-weight: 950; }
+    .features strong { color: #fff; }
+    .duration { margin-top: 28px; padding: 16px; border-radius: 18px; background: rgba(255,255,255,.07); color: #fff; font-weight: 880; }
+    .comparison { margin-top: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .dark-card { border-radius: var(--radius-lg); padding: 30px; background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.10); color: rgba(255,255,255,.78); }
+    .dark-card h3 { color: #fff; }
+    .dark-card p { color: rgba(255,255,255,.72); margin-bottom: 0; }
+    .split-list { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 18px; margin-top: 42px; }
+    .mini-card { border-radius: 24px; background: #fff; border: 1px solid var(--line); padding: 26px; box-shadow: var(--shadow-soft); }
+    .mini-card .num { width: 44px; height: 44px; display: grid; place-items: center; margin-bottom: 18px; border-radius: 15px; background: var(--grad); color: #fff; font-weight: 950; }
+    .mini-card p { color: var(--muted); margin-bottom: 0; }
+    .steps { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 18px; margin-top: 44px; }
+    .step { min-height: 220px; padding: 28px; border-radius: 24px; background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-soft); }
+    .step-num { width: 48px; height: 48px; display: grid; place-items: center; margin-bottom: 22px; border-radius: 16px; background: var(--grad); color: #fff; font-weight: 950; }
+    .step p { color: var(--muted); margin-bottom: 0; }
+    .cta-card { display: grid; grid-template-columns: 1.08fr .92fr; overflow: hidden; border-radius: var(--radius-xl); background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow); }
+    .cta-left, .cta-right { padding: clamp(34px, 5vw, 58px); }
+    .cta-left { background: radial-gradient(circle at 12% 12%, rgba(255, 201, 60, .24), transparent 33%), var(--cream); }
+    .cta-right { border-left: 1px solid var(--line); }
+    .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 13px 20px; border-radius: 999px; background: var(--grad); color: #fff; font-weight: 950; box-shadow: 0 16px 34px rgba(242,100,25,.26); }
+    .btn.secondary { background: #fff; color: var(--ink); border: 1px solid var(--line); box-shadow: none; }
+    .avatar-photo { width: 98px; height: 98px; display: block; object-fit: cover; object-position: center; border-radius: 28px; margin-bottom: 22px; border: 3px solid #fff; box-shadow: 0 18px 42px rgba(242,100,25,.20); }
+    .fallback-avatar { width: 98px; height: 98px; display: grid; place-items: center; border-radius: 28px; margin-bottom: 22px; background: var(--grad); color: #fff; font-size: 34px; font-weight: 950; }
+    .disclaimer { margin-top: 28px; color: rgba(255,255,255,.62); font-size: 13px; line-height: 1.5; }
+    footer { padding: 34px 22px; background: var(--ink); color: rgba(255,255,255,.62); font-size: 14px; }
+    .footer-inner { max-width: var(--max); margin: 0 auto; display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+
+    @media (max-width: 980px) {
+      section { padding: 74px 20px; }
+      .hero { min-height: auto; }
+      .meta-strip, .intro-grid, .pricing-grid, .comparison, .split-list, .steps, .cta-card { grid-template-columns: 1fr; }
+      .price-card.recommended { transform: none; }
+      .meta-strip div { border-right: 0; border-bottom: 1px solid var(--line); }
+      .meta-strip div:last-child { border-bottom: 0; }
+      .cta-right { border-left: 0; border-top: 1px solid var(--line); }
+    }
+    @media (max-width: 640px) {
+      .nav { align-items: flex-start; flex-direction: column; }
+      .nav-meta { justify-content: flex-start; }
+      h1 { font-size: clamp(42px, 14vw, 58px); }
+      h2 { font-size: clamp(32px, 10vw, 46px); }
+      .card, .price-card, .dark-card, .mini-card, .step { padding: 24px; }
+      .btn { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <header class="topbar">
+    <nav aria-label="Hlavní navigace" class="nav">
+      <a aria-label="Almao" class="brand" href="#top">
+        <img alt="Almao" class="brand-logo" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'brand-fallback',textContent:'A'}))" src="assets/almao-logo.webp"/>
+      </a>
+      <div class="nav-meta">
+        <span class="pill">Pro stropni-kazety.com</span>
+        <span class="pill">Možnosti první fáze spolupráce</span>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-paper" aria-label="Úvod">
+      <div class="container">
+        <div class="eyebrow">🧩 Navazuje na návrh e-mail marketingu</div>
+        <h1><span class="gradient-text">Možnosti první fáze spolupráce.</span><br>Tři realistické rozsahy.</h1>
+        <p class="lead">
+          Po projití návrhu pro stropni-kazety.com dávají smysl tři možné rozsahy. Nejde o klasický ceník položek. Jde o návrh první fáze podle toho, jestli chceme nejdřív zachytit zájem, postavit základní prodejní systém nebo rovnou připravit širší retenční systém.
+        </p>
+
+        <div class="meta-strip">
+          <div><span class="meta-k">E-shop</span><span class="meta-v">stropni-kazety.com</span></div>
+          <div><span class="meta-k">Fokus</span><span class="meta-v">renovace, dekorace a materiály</span></div>
+          <div><span class="meta-k">Doporučení</span><span class="meta-v">Fáze 2 · Prodejní základ</span></div>
+          <div><span class="meta-k">Platba</span><span class="meta-v">70 % před startem · 30 % po dokončení</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="kontext">
+      <div class="container">
+        <span class="section-label">Kontext</span>
+        <h2>Proč jsou to fáze</h2>
+        <p class="lead">
+          U sortimentu jako polystyrenové stropní kazety, umělé trámy, rozety, dekorace, sklovláknité tapety, ukončovací lišty, PVC obklady na stěnu, bytová chemie, barvy, nátěry nebo impregnace je důležité vědět, co zákazník řeší.
+        </p>
+
+        <div class="intro-grid">
+          <article class="card">
+            <h3>Co má systém řešit</h3>
+            <p>
+              Uvítací série má zachytit zákazníka a zjistit jeho preferenci. Opuštěný košík má vrátit rozpracovaný nákup. Ponákupové navázání má udržet kontakt po objednávce a otevřít prostor pro recenzi, podporu a další komunikaci. Reaktivace má vracet zákazníky, kteří se neozvali delší dobu.
+            </p>
+          </article>
+          <article class="card note-card">
+            <h3>Doporučená cesta</h3>
+            <p>
+              Jako první realizaci doporučuji Fázi 2. Obsahuje celý základní cyklus: zachycení zájmu, opuštěný košík, ponákupové navázání i jednu základní reaktivační automatizaci.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-dark" id="moznosti">
+      <div class="container">
+        <span class="section-label">Investice</span>
+        <h2>Tři možnosti první fáze</h2>
+        <p class="lead">
+          Každá možnost má jasný rozsah. Střední varianta je nejrozumnější start, protože řeší hlavní místa, kde dnes uniká potenciál, ale ještě nejde o příliš velký projekt.
+        </p>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Fáze 1</h3>
+            <div class="phase-sub">Zachytit zájem</div>
+            <div class="price">750 €</div>
+            <div class="price-note">cca 18 500 Kč · vstupní základ</div>
+            <div class="divider"></div>
+            <ul class="features">
+              <li>technická kontrola základů e-mailingu</li>
+              <li>základní nastavení odesílací domény</li>
+              <li>uvítací série pro nové kontakty</li>
+              <li>zachycení preference zákazníka</li>
+              <li>základní rozdělení podle zájmu</li>
+              <li>1 custom HTML šablona</li>
+              <li>základní texty e-mailů</li>
+              <li>doporučení dalšího postupu</li>
+            </ul>
+            <div class="duration">Trvání: 3–4 týdny</div>
+          </article>
+
+          <article class="price-card recommended">
+            <span class="badge">Doporučuji</span>
+            <h3>Fáze 2</h3>
+            <div class="phase-sub">Prodejní základ</div>
+            <div class="price">1 350 €</div>
+            <div class="price-note">cca 34 000 Kč · nejlepší první krok</div>
+            <div class="divider"></div>
+            <ul class="features">
+              <li>vše z Fáze 1</li>
+              <li><strong>uvítací série s preferencemi</strong></li>
+              <li><strong>opuštěný košík</strong></li>
+              <li><strong>ponákupové navázání po objednávce</strong></li>
+              <li>poděkování, podpora, kontrola spokojenosti a žádost o recenzi</li>
+              <li><strong>1 základní reaktivační automatizace</strong></li>
+              <li>reaktivace ve 2 e-mailech</li>
+              <li>segmentace podle hlavní kategorie zájmu</li>
+              <li>custom HTML vzhled pro automatizace</li>
+              <li>1 kolo úprav po spuštění podle prvních dat</li>
+            </ul>
+            <div class="duration">Trvání: 5–6 týdnů</div>
+          </article>
+
+          <article class="price-card">
+            <h3>Fáze 3</h3>
+            <div class="phase-sub">Retenční systém</div>
+            <div class="price">2 400 €</div>
+            <div class="price-note">cca 60 000 Kč · širší systém návratu</div>
+            <div class="divider"></div>
+            <ul class="features">
+              <li>vše z Fáze 2</li>
+              <li><strong>robustní reaktivační systém</strong></li>
+              <li>3 typy reaktivace</li>
+              <li>každá reaktivace po 2 e-mailech</li>
+              <li>reaktivace po nákupu</li>
+              <li>projektový / sezónní návrat</li>
+              <li>neaktivní kontakty</li>
+              <li><strong>smart doporučení podle dostupných dat a technických možností</strong></li>
+              <li>rozšířená ponákupová komunikace a návrat k dalšímu projektu</li>
+              <li>strategie newsletterů na 2–3 měsíce</li>
+              <li>2 kola úprav podle dat</li>
+              <li>jednoduché vyhodnocení a doporučení dalšího postupu</li>
+            </ul>
+            <div class="duration">Trvání: 8–10 týdnů</div>
+          </article>
+        </div>
+
+        <div class="comparison">
+          <article class="dark-card">
+            <h3>Proč doporučuji Fázi 2</h3>
+            <p>
+              Fáze 2 už nepokrývá jen nový kontakt. Řeší uvítací sérii, opuštěný košík, navázání po objednávce a základní návrat zákazníků. To je pro první fázi nejrozumnější poměr rozsahu a obchodního dopadu.
+            </p>
+          </article>
+          <article class="dark-card">
+            <h3>Kdy dává smysl Fáze 3</h3>
+            <p>
+              Fáze 3 dává smysl ve chvíli, kdy chcete pracovat s návratem zákazníků systematičtěji a využít i smart doporučení, pokud to dovolí dostupná data, tarif a technické propojení.
+            </p>
+          </article>
+        </div>
+
+        <p class="disclaimer">
+          Smart doporučení jsou ve Fázi 3 uvedena jako pokročilejší vrstva. Jejich přesný rozsah se potvrdí podle dostupných dat z e-shopu, tarifu a technických možností propojení.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-paper" id="reaktivace">
+      <div class="container">
+        <span class="section-label">Rozdíl v návratu zákazníků</span>
+        <h2>Jedna reaktivace vs. systém</h2>
+        <p class="lead">
+          Hlavní rozdíl mezi Fází 2 a Fází 3 není jen v počtu e-mailů. Rozdíl je v tom, jak důsledně systém pracuje se zákazníkem po nákupu a při jeho návratu.
+        </p>
+
+        <div class="split-list">
+          <article class="mini-card">
+            <span class="num">01</span>
+            <h3>Fáze 2</h3>
+            <p>Jedna základní reaktivační automatizace ve 2 e-mailech. Cílem je připomenout se zákazníkovi, který delší dobu nenakoupil.</p>
+          </article>
+          <article class="mini-card">
+            <span class="num">02</span>
+            <h3>Fáze 3</h3>
+            <p>Tři reaktivační větve: po nákupu, projektový/sezónní návrat a neaktivní kontakty. Každá větev má 2 e-maily.</p>
+          </article>
+          <article class="mini-card">
+            <span class="num">03</span>
+            <h3>Smart vrstva</h3>
+            <p>Pokud to technicky půjde, do Fáze 3 se zapojí smart doporučení podle dostupných produktových a zákaznických dat.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="postup">
+      <div class="container">
+        <span class="section-label">Jak dál</span>
+        <h2>Postup po výběru rozsahu</h2>
+        <div class="steps">
+          <article class="step"><span class="step-num">01</span><h3>Výběr fáze</h3><p>Vybereme rozsah, který dává pro e-shop teď největší smysl.</p></article>
+          <article class="step"><span class="step-num">02</span><h3>Záloha</h3><p>Pošlu fakturu. Standardně 70 % před startem a 30 % po dokončení.</p></article>
+          <article class="step"><span class="step-num">03</span><h3>Kick-off</h3><p>Projdeme technické přístupy, segmenty, strukturu automatizací a priority.</p></article>
+          <article class="step"><span class="step-num">04</span><h3>Realizace</h3><p>Připravím texty, šablony, automatizace a po spuštění první ladění.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft" id="kontakt">
+      <div class="container">
+        <div class="cta-card">
+          <div class="cta-left">
+            <span class="section-label">Doporučení</span>
+            <h2>Za mě dává největší smysl Fáze 2.</h2>
+            <p class="lead">
+              Je dostatečně silná na to, aby pokryla hlavní nákupní cyklus, ale stále jde o rozumný první krok. Pokud se po prvních datech ukáže větší potenciál, retenční systém a smart doporučení můžeme rozšířit v další fázi.
+            </p>
+            <div class="btns">
+              <a class="btn" href="mailto:s.hrusovsky@almao.cz?subject=stropni-kazety.com%20-%20v%C3%BDb%C4%9Br%20f%C3%A1ze%20spolupr%C3%A1ce">✉ Napsat Štefanovi</a>
+              <a class="btn secondary" href="tel:+420705988788">Zavolat: +420 705 988 788</a>
+            </div>
+          </div>
+          <div class="cta-right">
+            <img alt="Štefan Hrušovský" class="avatar-photo" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'fallback-avatar',textContent:'ŠH'}))" src="assets/stefan-hrusovsky.webp"/>
+            <h3>Štefan Hrušovský</h3>
+            <p><strong>Almao · e-mail marketing</strong></p>
+            <p style="color:var(--muted)">Pomáhám menším a středním e-shopům v SK/CZ trhu nastavit e-mail marketing tak, aby nebyl jen o newsletterech, ale o systému na opakované nákupy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>© Almao · Štefan Hrušovský</span>
+      <span>Pro stropni-kazety.com</span>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
